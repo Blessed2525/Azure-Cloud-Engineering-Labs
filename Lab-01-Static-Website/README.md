@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="images/From%20Local%20to%20Cloud_%20Azure%20Architecture.png" alt="From Local to Cloud - Azure Architecture" width="100%">
+</p>
 <div align="center">
 
 # ☁️ FROM LOCAL TO CLOUD
