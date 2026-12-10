@@ -289,30 +289,39 @@ infrastructure.
 
 ## 📸 Deployment Evidence
 
-Screenshots will be added to demonstrate
-the completed infrastructure and website.
 
-### 01 | Resource Group
+### 01 | Initial Azure Deployment
 
-Screenshot pending.
+![Initial Azure Deployment](images/01-initial-deployment.jpeg.jpeg)
 
-### 02 | Storage Account
+### 02 | Storage Account Deployment
 
-Screenshot pending.
+![Storage Account Deployment](images/02-storage-deployment.jpeg.jpeg)
 
-### 03 | Static Website Configuration
+### 03 | Storage Account Configuration
 
-Screenshot pending.
+![Storage Account Overview](images/06-storage-account-overview.jpeg.png)
 
-### 04 | Website Container
+### 04 | Static Website Configuration
 
-Screenshot pending.
+![Static Website Configuration](images/03-static-website-configuration.jpeg.jpeg)
 
-### 05 | Successful Deployment
+### 05 | Azure Storage Containers
 
-Screenshot pending.
+![$web Container](images/04-web-container.jpeg.jpeg)
+
+### 06 | HTML File Verification
+
+![HTML Blob Verification](images/07-html-blob-verification.jpeg.png)
+
+### 07 | Successful Website Deployment
+
+![Live Azure Website](images/05-successful-website.jpeg.jpeg)
+
+**Deployment Result:** Successfully deployed and validated a static website using Azure Blob Storage without provisioning a virtual machine.
 
 ---
+
 
 ## 🟢 Final Deployment Results
 
