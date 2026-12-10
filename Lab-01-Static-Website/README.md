@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="images/From%20Local%20to%20Cloud_%20Azure%20Architecture.png" alt="From Local to Cloud - Azure Architecture" width="100%">
-</p>
 <div align="center">
 
 # ☁️ FROM LOCAL TO CLOUD
@@ -21,18 +18,6 @@
 December 7, 2026
 
 </div>
-
----
-
-<div align="center">
-
-| Virtual Machines | Challenges Resolved | Successful Deployment |
-|:---:|:---:|:---:|
-| **0** | **2** | **1** |
-
-</div>
-
----
 
 ## 🧭 Project Navigation
 
@@ -352,8 +337,8 @@ The website successfully displayed:
 - [x] Public access issue resolved
 - [x] Blank website issue resolved
 - [x] Website functionality verified
-- [ ] Deployment evidence uploaded
-- [ ] Updated Loom video published
+- [x] Deployment evidence uploaded
+- [x] Loom video published
 - [ ] Resource cleanup verified
 
 ---
