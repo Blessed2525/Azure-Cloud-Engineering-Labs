@@ -80,13 +80,23 @@ website hosting capabilities.
 
 ## 🎬 Video Walkthrough
 
-> Updated Loom demonstration coming soon.
 
-The walkthrough will cover the architecture,
-Azure configurations, deployment process,
-troubleshooting, and final results.
+<p align="center">
+  <a href="https://www.loom.com/share/d858a084e6254397b37fb018a784d9c7">
+    <img src="https://img.shields.io/badge/Watch%20Project%20Walkthrough-Loom-625DF5?style=for-the-badge&logo=loom&logoColor=white" alt="Watch Project Walkthrough">
+  </a>
+</p>
 
----
+In this video, I demonstrate the complete Azure static website deployment process, including:
+
+- Azure resource provisioning
+- Storage account configuration
+- Static website hosting
+- HTML file deployment
+- Engineering challenges and troubleshooting
+- Successful deployment validation
+
+The walkthrough demonstrates my hands-on experience with Microsoft Azure and my approach to cloud infrastructure deployment and problem-solving.
 
 ## 🏗️ Behind the Architecture
 
