@@ -339,7 +339,7 @@ The website successfully displayed:
 - [x] Website functionality verified
 - [x] Deployment evidence uploaded
 - [x] Loom video published
-- [ ] Resource cleanup verified
+- [x] Resource cleanup completed
 
 ---
 
@@ -447,7 +447,7 @@ when they are no longer needed.
 Deleting the associated Resource Group will
 remove the resources contained within it.
 
-**Cleanup Status:** Pending verification.
+**Cleanup Status:** Following successful deployment and validation, the Azure Resource Group and Storage Account were deleted to prevent unnecessary cloud costs.
 
 ---
 
