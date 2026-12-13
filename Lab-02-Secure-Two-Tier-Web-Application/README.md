@@ -463,7 +463,7 @@ validated when troubleshooting Linux systems.
 
 ### 02 | Web Server Deployment
 
-![Web Server Deployment](images/02-web-server.jpeg)
+![Web Server Deployment](images/web%20server.jpg)
 
 ### 03 | Private Database Server Deployment
 
