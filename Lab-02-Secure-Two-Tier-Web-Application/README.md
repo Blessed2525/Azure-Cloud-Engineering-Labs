@@ -76,7 +76,13 @@ web application or database engine.
 
 ## 🎬 Video Walkthrough
 
-*Recorded walkthrough coming soon.*
+
+<p align="center">
+  <a href="https://www.loom.com/share/b8c73a6c012f47bfbfb2f7d4095a55ff">
+    <img src="https://img.shields.io/badge/Watch%20Project%20Walkthrough-Loom-625DF5?style=for-the-badge&logo=loom&logoColor=white" alt="Watch Project Walkthrough">
+  </a>
+</p>
+
 
 In this walkthrough, I will demonstrate:
 
