@@ -457,8 +457,52 @@ validated when troubleshooting Linux systems.
 
 ## 📸 Deployment Evidence
 
-Screenshots will be added following the
-recorded deployment.
+### 01 | Virtual Network Deployment
+
+![Virtual Network Deployment](images/01-virtual-network.jpeg)
+
+### 02 | Web Server Deployment
+
+![Web Server Deployment](images/02-web-server.jpeg)
+
+### 03 | Private Database Server Deployment
+
+![Database Server Deployment](images/03-database-server.jpeg)
+
+### 04 | SSH Connectivity Troubleshooting
+
+![SSH Connection Timeout](images/04-ssh-timeout.png)
+
+Identified an incorrect public IP address
+and corrected the SSH connection command.
+
+### 05 | Successful SSH Authentication
+
+![Successful SSH Connection](images/05-ssh-success.png)
+
+### 06 | Private Network Connectivity
+
+![Private Connectivity](images/06-private-connectivity.png)
+
+Successfully transmitted and received four
+packets with 0% packet loss.
+
+### 07 | Network Security Group Configuration
+
+![Database NSG Configuration](images/07-nsg-configuration.jpeg)
+
+Configured AllowWebSubnet at priority 100
+and DenyOtherInbound at priority 200.
+
+### 08 | Final Connectivity Validation
+
+![Final Connectivity Validation](images/08-final-validation.png)
+
+**Deployment Result:** Successfully validated
+private connectivity following the database
+NSG configuration, with 0% packet loss.
+
+---
 
 ### 01 | Virtual Network Configuration
 
