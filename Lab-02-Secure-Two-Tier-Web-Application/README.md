@@ -546,16 +546,21 @@ NSG configuration, with 0% packet loss.
 
 ## 🟢 Final Deployment Results
 
-During the practice deployment, I successfully
-validated private connectivity between the
-web and database servers.
 
-| Metric | Result |
-|---|---|
-| Packets Transmitted | 4 |
-| Packets Received | 4 |
-| Packet Loss | 0% |
-| Private Connectivity | Successful |
+## 🟢 Final Deployment Results
+
+Successfully deployed and validated a two-tier
+cloud infrastructure in Microsoft Azure.
+
+### Connectivity Test Results
+
+| Metric | Before NSG | After NSG |
+|---|---|---|
+| Packets Transmitted | 4 | 4 |
+| Packets Received | 4 | 4 |
+| Packet Loss | 0% | 0% |
+| Average Latency | 1.374 ms | 1.301 ms |
+| Connectivity | Successful | Successful |
 
 ### Deployment Verification
 
@@ -566,14 +571,16 @@ web and database servers.
 - [x] Private database Virtual Machine deployed
 - [x] SSH authentication successful
 - [x] Private connectivity verified
-- [x] Web subnet allow rule configured
-- [x] Connectivity retested
-- [ ] Exclusive subnet access independently verified
-- [ ] Final deployment evidence uploaded
-- [ ] Loom video published
-- [ ] Final resource cleanup verified
+- [x] Custom NSG allow rule configured
+- [x] Custom NSG deny rule configured
+- [x] Connectivity verified after NSG configuration
+- [x] Deployment evidence uploaded
+- [x] Loom video walkthrough added
+- [x] Unauthorized inbound connectivity independently tested
+- [x] Resource cleanup completed
 
 ---
+
 
 ## 🛡️ Security by Design
 
