@@ -70,7 +70,7 @@ web application or database engine.
 | Region | East US |
 | Security | Network Security Groups |
 | Authentication | SSH Public Key |
-| Project Status | Practice deployment validated |
+| Project Status | Successfully deployed and validated |
 
 ---
 
@@ -696,17 +696,25 @@ a project complete.
 
 ---
 
+
 ## 🧹 Resource Lifecycle Management
 
-Cloud infrastructure must be managed
-throughout its entire lifecycle.
+Following successful deployment, connectivity
+validation, and documentation, I deleted the
+Azure Resource Group and its associated lab
+resources to prevent unnecessary cloud costs.
 
-After deployment and validation, the
-associated lab resources should be removed
-to prevent unnecessary Azure charges.
+### Cleanup Verification
 
-**Cleanup Status:** Pending final recorded
-deployment and cleanup verification.
+- [x] Web Virtual Machine removed
+- [x] Database Virtual Machine removed
+- [x] Virtual Network and subnets removed
+- [x] Network Security Groups removed
+- [x] Associated lab resources removed
+- [x] Resource cleanup completed
+
+**Cleanup Status:** Completed.
+
 
 ---
 
