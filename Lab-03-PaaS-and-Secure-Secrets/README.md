@@ -217,48 +217,33 @@ During my recorded redeployment, DTU percentage was unavailable in the Metrics p
 
 ## 📸 Deployment Evidence
 
-The following evidence is intended for the `images/` directory. Screenshots from the final recording will be added after they are reviewed and redacted.
-
-| Order | Evidence | Suggested file name |
-| --- | --- | --- |
-| 01 | Remaining Lab 02 infrastructure | `01-lab02-infrastructure.png` |
-| 02 | SQL Database deployment or Online overview | `02-sql-database.png` |
-| 03 | Key Vault overview | `03-key-vault.png` |
-| 04 | Key Vault Administrator assignment | `04-key-vault-admin-rbac.png` |
-| 05 | Enabled secret (name and status only) | `05-sql-secret.png` |
-| 06 | VM system-assigned managed identity | `06-managed-identity.png` |
-| 07 | Key Vault Secrets User assignment | `07-vm-rbac.png` |
-| 08 | Azure Monitor utilization chart | `08-azure-monitor-metrics.png` |
-
-Do not publish passwords, secret values, private SSH keys, personal public IPs, or unnecessary identity and subscription identifiers.
-
-<!--
-After uploading and verifying the actual screenshots and extensions, replace the evidence table or add:
+The following screenshots document my original hands-on lab and recorded Loom walkthrough.
 
 ### 01 | Remaining Lab 02 Infrastructure
-![Lab 02 infrastructure](images/01-lab02-infrastructure.png)
+![Lab 02 Infrastructure](images/01-lab02-infrastructure.png)
 
-### 02 | SQL Database Deployment
-![SQL database](images/02-sql-database.png)
+### 02 | Azure SQL Database Deployment
+![SQL Database](images/02-sql-database.png)
 
-### 03 | Key Vault Deployment
-![Key Vault](images/03-key-vault.png)
+### 03 | Azure Key Vault Deployment
+![Key Vault Deployment](images/03-key-vault.png)
 
 ### 04 | Administrator Role Assignment
-![Administrator role](images/04-key-vault-admin-rbac.png)
+![Administrator RBAC](images/04-key-vault-admin-rbac.png)
 
-### 05 | SQL Password Secret
-![Enabled SQL secret](images/05-sql-secret.png)
+### 05 | SQL Password Secret Configuration
+![SQL Secret Configuration](images/05-sql-secret.png)
 
-### 06 | Managed Identity
-![Managed identity](images/06-managed-identity.png)
+### 06 | System-Assigned Managed Identity
+![Managed Identity](images/06-managed-identity.png)
 
 ### 07 | VM Key Vault Access
-![VM role assignment](images/07-vm-rbac.png)
+![VM RBAC Assignment](images/07-vm-rbac.png)
 
-### 08 | Azure Monitor
-![Database metrics](images/08-azure-monitor-metrics.png)
--->
+### 08 | Azure Monitor Metrics
+![Azure Monitor Metrics](images/08-azure-monitor-metrics.png)
+
+DTU percentage was monitored during the original lab. CPU percentage was used during the Loom walkthrough because the DTU metric was unavailable.
 
 ---
 
